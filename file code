@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduNova - Learn new skills with expert-led online courses.">
+    <title>EduNova | Learn Without Limits</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Edu<span>Nova.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-btn">Join Now</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tagline">LEARN. GROW. SUCCEED.</span>
+
+                <h1>Unlock Your Potential With <span>Online Learning</span></h1>
+
+                <p>
+                    Explore expert-led courses, develop valuable skills
+                    and take the next step towards your dream career.
+                    Learn anytime, anywhere.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#courses" class="primary-btn">Explore Courses</a>
+                    <a href="#about" class="secondary-btn">Learn More</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>10K+</h3>
+                        <p>Happy Students</p>
+                    </div>
+
+                    <div>
+                        <h3>50+</h3>
+                        <p>Expert Courses</p>
+                    </div>
+
+                    <div>
+                        <h3>25+</h3>
+                        <p>Expert Mentors</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900"
+                    alt="Students learning together with laptops">
+            </div>
+        </section>
+
+
+        <!-- CATEGORIES SECTION -->
+
+        <section class="categories section" id="categories">
+
+            <div class="section-heading">
+                <span class="tagline">EXPLORE YOUR INTERESTS</span>
+                <h2>Popular Categories</h2>
+                <p>Find the perfect learning path for your goals.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <article class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Development</h3>
+                    <p>12 Courses</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>Graphic Design</h3>
+                    <p>8 Courses</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">🤖</div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>10 Courses</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">📊</div>
+                    <h3>Business</h3>
+                    <p>7 Courses</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">📱</div>
+                    <h3>Digital Marketing</h3>
+                    <p>6 Courses</p>
+                </article>
+
+                <article class="category-card">
+                    <div class="category-icon">📸</div>
+                    <h3>Photography</h3>
+                    <p>5 Courses</p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- COURSES SECTION -->
+
+        <section class="courses section" id="courses">
+
+            <div class="section-heading">
+                <span class="tagline">LEARN SOMETHING NEW</span>
+                <h2>Our Popular Courses</h2>
+                <p>Upgrade your knowledge with our top-rated courses.</p>
+            </div>
+
+            <div class="course-grid">
+
+                <article class="course-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=700"
+                        alt="Laptop displaying web development code">
+
+                    <div class="course-info">
+                        <span class="course-category">Development</span>
+                        <h3>Complete Web Development Bootcamp</h3>
+                        <p>Learn HTML, CSS and modern web development.</p>
+
+                        <div class="course-rating">★★★★★ <span>4.9 (120 reviews)</span></div>
+
+                        <div class="course-bottom">
+                            <strong>₹1,499</strong>
+                            <a href="#contact">Enroll Now →</a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="course-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=700"
+                        alt="Creative colorful graphic design artwork">
+
+                    <div class="course-info">
+                        <span class="course-category">Design</span>
+                        <h3>Graphic Design Masterclass</h3>
+                        <p>Learn creative design, layouts and branding.</p>
+
+                        <div class="course-rating">★★★★★ <span>4.8 (95 reviews)</span></div>
+
+                        <div class="course-bottom">
+                            <strong>₹999</strong>
+                            <a href="#contact">Enroll Now →</a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="course-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=700"
+                        alt="Computer screen displaying programming code">
+
+                    <div class="course-info">
+                        <span class="course-category">AI & Technology</span>
+                        <h3>Artificial Intelligence Basics</h3>
+                        <p>Discover AI, machine learning and its applications.</p>
+
+                        <div class="course-rating">★★★★★ <span>4.9 (150 reviews)</span></div>
+
+                        <div class="course-bottom">
+                            <strong>₹1,799</strong>
+                            <a href="#contact">Enroll Now →</a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="course-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700"
+                        alt="Business analytics dashboard on a laptop">
+
+                    <div class="course-info">
+                        <span class="course-category">Business</span>
+                        <h3>Business Analytics Fundamentals</h3>
+                        <p>Understand data and make smarter decisions.</p>
+
+                        <div class="course-rating">★★★★★ <span>4.7 (80 reviews)</span></div>
+
+                        <div class="course-bottom">
+                            <strong>₹1,299</strong>
+                            <a href="#contact">Enroll Now →</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ABOUT / WHY CHOOSE US -->
+
+        <section class="about section" id="about">
+
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
+                    alt="A team collaborating in a learning environment">
+            </div>
+
+            <div class="about-content">
+                <span class="tagline">WHY CHOOSE EDUNOVA?</span>
+
+                <h2>Make Learning Simple, Smart and Effective</h2>
+
+                <p>
+                    At EduNova, we believe education should be accessible
+                    to everyone. Our platform helps learners gain practical
+                    knowledge and build skills for the future.
+                </p>
+
+                <ul class="benefits">
+                    <li>✓ Expert-led online courses</li>
+                    <li>✓ Learn anytime and anywhere</li>
+                    <li>✓ Affordable learning plans</li>
+                    <li>✓ Certificates after course completion</li>
+                    <li>✓ Beginner-friendly learning experience</li>
+                </ul>
+
+                <a href="#courses" class="primary-btn">Start Learning</a>
+            </div>
+        </section>
+
+
+        <!-- TESTIMONIALS -->
+
+        <section class="testimonials section" id="testimonials">
+
+            <div class="section-heading">
+                <span class="tagline">STUDENT EXPERIENCES</span>
+                <h2>What Our Students Say</h2>
+                <p>Real feedback from our learning community.</p>
+            </div>
+
+            <div class="testimonial-grid">
+
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "The web development course helped me understand
+                        coding from the basics. The lessons were easy to follow."
+                    </p>
+                    <h3>Priya Sharma</h3>
+                    <span>Web Development Student</span>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "I really enjoyed the graphic design course.
+                        It helped me improve my creativity and practical skills."
+                    </p>
+                    <h3>Rahul Mehta</h3>
+                    <span>Design Student</span>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "EduNova made learning AI easier for me.
+                        The content was organised and beginner-friendly."
+                    </p>
+                    <h3>Ananya Verma</h3>
+                    <span>AI Student</span>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- PRICING SECTION -->
+
+        <section class="pricing section" id="pricing">
+
+            <div class="section-heading">
+                <span class="tagline">SIMPLE & AFFORDABLE</span>
+                <h2>Choose Your Learning Plan</h2>
+                <p>Find a plan that suits your learning goals.</p>
+            </div>
+
+            <div class="pricing-grid">
+
+                <article class="price-card">
+                    <h3>Basic</h3>
+                    <p>Perfect for beginners</p>
+                    <h2>₹499 <span>/ month</span></h2>
+
+                    <ul>
+                        <li>✓ Access to 3 courses</li>
+                        <li>✓ Basic learning resources</li>
+                        <li>✓ Community support</li>
+                        <li>✕ Course certificates</li>
+                    </ul>
+
+                    <a href="#contact" class="price-btn">Get Started</a>
+                </article>
+
+
+                <article class="price-card featured">
+                    <span class="popular-label">MOST POPULAR</span>
+                    <h3>Pro</h3>
+                    <p>For serious learners</p>
+                    <h2>₹999 <span>/ 6 months</span></h2>
+
+                    <ul>
+                        <li>✓ Unlimited courses</li>
+                        <li>✓ Learning resources</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Course certificates</li>
+                    </ul>
+
+                    <a href="#contact" class="price-btn">Get Started</a>
+                </article>
+
+
+                <article class="price-card">
+                    <h3>Premium</h3>
+                    <p>For advanced learners</p>
+                    <h2>₹1,499 <span>/ 1.5 years</span></h2>
+
+                    <ul>
+                        <li>✓ Everything in Pro</li>
+                        <li>✓ Personal mentorship</li>
+                        <li>✓ Project guidance</li>
+                        <li>✓ Career resources</li>
+                    </ul>
+
+                    <a href="#contact" class="price-btn">Get Started</a>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="contact section" id="contact">
+
+            <div class="section-heading">
+                <span class="tagline">GET IN TOUCH</span>
+                <h2>Start Your Learning Journey</h2>
+                <p>Have questions? Send us a message.</p>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Interested Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select a course</option>
+                        <option>Web Development</option>
+                        <option>Graphic Design</option>
+                        <option>Artificial Intelligence</option>
+                        <option>Business Analytics</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="primary-btn">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">Edu<span>Nova.</span></a>
+                <p>Learn today. Lead tomorrow.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#courses">Courses</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <p>Email: hello@edunova.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>India</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Follow Us</h3>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.linkedin.com/">LinkedIn</a>
+                <a href="https://www.facebook.com/">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 EduNova. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
